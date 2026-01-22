@@ -1,0 +1,623 @@
+/*==========Author Info==============
+  Name:
+  Email:
+  Phone:
+  Website:
+=====================================*/
+
+/*==== Colors Used in this Template====
+  1.Text black color-#232323
+  2.Deep orange color-#ef7e19
+  3.Light orange color-#f78927
+  =================================*/
+
+
+/* ==========================================
+ Google Fonts = Meie+Script+ Exo2+ Montserrat 
+============================================*/
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Meie+Script&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ===========================
+       Global CSS 
+==============================*/
+body{
+	font-family: "Montserrat", sans-serif;
+	color: #232323;
+}
+h1,h2,h3,h4,h5,h6{
+	font-family: "Exo 2", sans-serif;
+}
+a{
+	text-decoration: none;
+}
+ul{
+	margin: 0;
+	padding: 0;
+}
+.clients-name{
+	 font-family: "Meie Script", cursive;
+}
+/* ===========================
+       Header Section CSS 
+==============================*/
+header{
+	background: url(../img/background.png) no-repeat center top;
+	background-size: cover;
+}
+.navbar{
+	padding-top: 0;
+}
+.logo{
+	padding: 10px 0;
+}
+.navbar-toggler .fa-bars{
+	color: #fff;
+    font-size: 24px
+}
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0;
+	
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+	color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding-top: 55px;
+}
+.navbar-expand-lg .navbar-nav .nav-link:focus, 
+.navbar-expand-lg .navbar-nav .nav-link:hover:not(.active){
+	color: #ef7e19;
+}
+
+.navbar-nav .nav-link.active, 
+.navbar-nav .nav-link.show {
+	color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    background: #272727;
+    padding-top: 55px;
+    border-bottom: 2px solid #ef7e19;
+}
+/*banner content*/
+.banner-content{
+	padding: 40px 0 160px;
+}
+.banner-content h1{
+	color: #fff;
+	text-transform: uppercase;
+	font-weight: 700;
+	font-size: 38px;
+}
+.banner-content h1 span{
+	color: #ef7e19;
+}
+.banner-content p{
+	color: #fff;
+	padding: 15px 0;
+    font-size: 15px;
+}
+.banner-content a{
+	background: #ef7e19;
+	color: #fff;
+	text-transform: uppercase;
+	padding: 10px 40px;
+	font-weight: 600;
+	transition: 0.4s ease-in-out;
+}
+.banner-content a:hover{
+	background: #ff973a; 
+	color: #fff;
+}
+/* ===========================
+       Intro Section CSS 
+==============================*/
+.intro{
+	background: url(../img/hotspot.png) no-repeat;
+    background-position: right;
+    background-size: 66%;
+    padding: 100px 0;
+    margin-top: -110px;
+}
+.intro h1{
+	color: #232323;
+	font-weight: 700;
+	text-transform: uppercase;
+	padding-top: 50px;
+}
+.intro h1 span{
+	color: #ef7e19;
+}
+.intro p{
+	font-weight: 500;
+    line-height: 28px;
+    padding: 15px 75px 15px 0;
+}
+.intro a{
+	background: #ef7e19;
+	color: #fff;
+	text-transform: uppercase;
+	padding: 10px 40px;
+	font-weight: 600;
+	transition: 0.4s ease-in-out;
+}
+.intro a:hover{
+	background: #ff973a; 
+	color: #fff;
+}
+.image-holder{
+	position: relative;
+	width: 100%;
+    height: 100%;
+}
+.hotspot-image{
+	display: none;
+}
+.algo-content{
+	position: absolute;
+    width: 227px;
+    text-align: center;
+    border: 3px solid #ef7e19;
+    bottom: 7px;
+    left: 65px; 
+    background: #fff; 
+}
+.algo-content h4{
+	font-size: 18px;
+	font-weight: 700;
+    text-transform: uppercase;
+
+}
+.algo-content p{
+	font-size: 10px;
+    padding: 0px 8px 0;
+    line-height: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+
+}
+/* ===========================
+       Gallery Section CSS 
+==============================*/
+.gallery{
+	padding: 125px 0 75px;
+	position: relative;
+}
+.gallery-heading{
+	position: absolute;
+    top: 45%;
+    right: -17%;
+    transform: rotate(-90deg);
+
+}
+.gallery-heading h1{
+	color: #efefef;
+    text-transform: uppercase;
+    font-size: 70px;
+    font-weight: 900;
+}
+.gallery-btn-group{
+	text-align: center;
+	padding-bottom: 75px;
+}
+.gallery-btn-group ul li{
+	list-style: none;
+	display: inline;
+}
+.gallery-btn-1{
+	border: 1px solid #ef7e19;
+    color: #ef7e19;
+    padding: 8px 10px;
+    text-transform: uppercase;
+    transition: 0.4s ease-in-out;
+
+}
+.gallery-btn-1:hover{
+	background: #ef7e19;
+	color: #fff;
+}
+.gallery-btn-2{
+	border: 1px solid #ef7e19;
+    color: #fff;
+    padding: 8px 47px;
+    text-transform: uppercase;
+    background: #ef7e19;
+    transition: 0.4s ease-in-out;
+}
+.gallery-btn-2:hover{
+	background: #fff;
+	color: #ef7e19;
+}
+/* Gallery Item */
+.gallery-item{
+	position: relative;
+	overflow: hidden;
+	transition: 0.4s ease-in-out;
+	margin-bottom: 25px;
+}
+.gallery-title{
+    position: relative;
+    width: 100%;
+    height: 75px;
+    padding-top: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    margin-top: -75px;
+}
+.gallery-title h3{
+	color:  #fff;
+	text-transform: uppercase;
+	font-size: 24px;
+	margin: 0;
+}
+.gallery-hover-content{
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+    left: -100%;
+    background: #ef7e19;
+    transition: 0.4s ease-in-out;
+}
+.ghover-head{
+	background: #f78927;
+}
+.ghover-head h3{
+	color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 17px;
+    padding: 15px;
+    font-weight: 600;
+
+}
+.ghover-body p{
+	padding: 20px;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+	
+}
+.gallery-item:hover .gallery-hover-content{
+	left: 0;
+}
+
+.structure{
+	padding: 0 0 75px;
+	position: relative;
+}
+.structure-heading{
+	position: absolute;
+    top: 45%;
+    left: -13%;
+    transform: rotate(90deg);
+
+}
+.structure-heading h1{
+	color: #efefef;
+    text-transform: uppercase;
+    font-size: 70px;
+    font-weight: 900;
+}
+.structure h2{
+	color: #232323;
+	text-align: center;
+	text-transform: uppercase;
+	font-weight: 700;
+	margin-bottom: 75px;
+
+}
+.structure h2 span{
+	color: #ef7e19;
+
+}
+.option-panel{
+	border-left: 5px solid #ef7e19;
+}
+.option-panel ul li{
+	list-style: none;
+    font-size: 22px;
+    line-height: 60px;
+    font-weight: 400;
+    color: #c8c8c8;
+    cursor: pointer;
+
+}
+
+.option-panel ul li span{
+	font-weight: 600;
+	padding: 0 30px;
+}
+.option-panel ul .active{
+	background: #f5f5f5;
+	color: #202020;
+}
+/* ===========================
+       Story Section CSS 
+==============================*/
+.story{
+	padding: 75px 0;
+	position: relative;
+}
+.story-heading{
+	position: absolute;
+    top: 45%;
+    right: -13%;
+    transform: rotate(-90deg);
+}
+.story-heading h1{
+	color: #efefef;
+    text-transform: uppercase;
+    font-size: 70px;
+    font-weight: 900;
+
+}
+.story-item{
+	transition: 0.4s ease-in-out;
+}
+.story-content{
+	border-left: 2px solid #ef7e19;
+	border-right: 2px solid #ef7e19;
+	transition: 0.4s ease-in-out;
+}
+.story-content p{
+	padding: 20px;
+    font-size: 15px;
+    text-transform: uppercase;
+    margin: 0;
+}
+.story-item a{
+	background: #ef7e19;
+    color: #fff;
+    text-transform: uppercase;
+    display: block;
+    text-align: center;
+    padding: 10px;
+}
+.story-item:hover .story-content{
+	border-left: 2px solid transparent;
+	border-right: 2px solid transparent;
+}
+.story-item:hover{
+	box-shadow: 0 10px 25px #eee;
+	margin-top: 10px;
+	cursor: pointer; 
+}
+/* ===========================
+       Testimonial Section CSS 
+==============================*/
+.testimonial{
+	padding: 50px 0;
+	position: relative;
+}
+.review-heading{
+	position: absolute;
+    top: 45%;
+    left: -17%;
+    transform: rotate(90deg);
+}
+.review-heading h1{
+	color: #efefef;
+    text-transform: uppercase;
+    font-size: 70px;
+    font-weight: 900;
+}
+.testimonial h2{
+	color: #232323;
+	text-transform: uppercase;
+	font-weight: 700;
+	margin-bottom: 75px;
+}
+.testimonial h2 span{
+	color: #ef7e19;
+}
+.quote-image{
+	background: url(../img/quote.png) no-repeat center center;
+}
+.owl-carousel .item{
+	background: url(../img/review.png) no-repeat center top;
+	background-size: contain;
+}
+.review-content{
+	text-align: center;
+}
+.space-div{
+	height: 30px;
+}
+.review-content .client-img{
+	width: 75px !important;
+	height: 75px;
+	border-radius: 50%;
+	margin: 0 auto;
+}
+.review-content p{
+	color: #fff;
+    padding: 20px 130px;
+    text-align: left;
+}
+.review-content h5{
+	color: #fff;
+    font-size: 16px;
+    margin-top: -13px;
+    padding-bottom: 181px;
+}
+.owl-theme .owl-nav.disabled+.owl-dots{
+    margin-top: -145px;
+    position: absolute;
+    left: 40%;
+    z-index: 100;
+    color: #fff;
+}
+.owl-theme .owl-dots .owl-dot span {
+    width: 10px;
+    height: 10px;
+    margin: 5px 7px;
+    background: #f6b881 !important;
+    display: block;
+    -webkit-backface-visibility: visible;
+    transition: opacity .2s ease;
+    border-radius: 30px;
+}
+.owl-theme .owl-dots .owl-dot.active span, 
+.owl-theme .owl-dots .owl-dot:hover span {
+    background: #fff !important;
+}
+/* ===========================
+       footer Section CSS 
+==============================*/
+footer{
+	background: url(../img/footer.bg.png) no-repeat center top;
+	background-size: cover;
+}
+footer h2{
+	color: #fff;
+	text-transform: uppercase;
+	font-weight: 700;
+	margin: 40px 0;
+	text-align: center;
+}
+footer h2 span{
+	color: #ef7e19;
+}
+footer form .mb-3 {
+    margin-bottom: 1.5rem !important;
+}
+footer .form-control{
+    width: 70%;
+    padding: 0.400rem .75rem;
+    color: #e1e1e1;
+    background-color: transparent;
+    border: 1px solid #e1e1e1;
+    border-radius: 0;
+    margin: 0 auto;
+}
+footer .form-control:focus{
+    color: #e1e1e1;
+    background-color: transparent;
+    border-color: #ef7e19;
+    outline: 0;
+    box-shadow: 0 0 0 0 rgba(13, 110, 253, .25);
+}
+footer .btn-footer-form{
+    padding: 0.400rem .75rem;
+    display: block;
+    margin: 0 auto 25px;
+    width: 70%;
+    color: #fff;
+    background: #ef7e19;
+    text-transform: uppercase;
+    border: 1px solid #ef7e19;
+    border-radius: 0;
+}
+.contact-info{
+	text-align: center;
+}
+.contact-info .fa-home,
+.contact-info .fa-phone,
+.contact-info .fa-envelope{
+	color: #ef7e19;
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+.contact-info p{
+	color: #fff;
+	font-size: 14px;
+    line-height: 20px;
+    margin: 0;
+}
+footer h3{
+	color: #fff;
+    text-align: center;
+    margin: 15px 0 10px;
+}
+.social-media{
+	text-align: center;
+}
+.social-media li{
+	display: inline;
+	margin: 0 8px;
+}
+.social-media li .fa-facebook,
+.social-media li .fa-twitter,
+.social-media li .fa-youtube,
+.social-media li .fa-pinterest{
+	width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #fff;
+    text-align: center;
+}
+.social-media li .fa-facebook{
+	background: #3b5998;
+
+}
+.social-media li .fa-twitter{
+	background: #55acee;
+}
+.social-media li .fa-youtube{
+	background: #ff0000;
+
+}
+.social-media li .fa-pinterest{
+	background: #cb2027;
+
+}
+.copyright{
+	border-top: 1px solid #515151; 
+
+}
+.copyright p{
+	color: #b5b5b5;
+	text-align: center;
+	font-size: 14px;
+	padding: 20px 0;
+	margin: 0;
+}
+
+/* ===========================
+      Media Query For Tab 
+==============================*/
+
+/* ===========================
+      Media Query For Mobile 
+==============================*/
+@media ( min-width: 320px ) and (max-width: 576px)
+{
+	header { background-position: 35%;}
+	.navbar-nav .nav-link.active, 
+	.navbar-nav .nav-link.show { padding: 10px; }
+	.navbar-expand-lg .navbar-nav .nav-link{ padding: 10px;}
+	.banner-content {padding: 10px 0 100px;}
+	.banner-content h1 {font-size: 26px;}
+	.banner-content p {padding: 10px 0; font-size: 15px;}
+	.intro{ background: initial; }
+	.hotspot-image {display: block; margin: 25px auto;}
+	.algo-content { position: relative; width: 100%; bottom: 0; left: 0;}
+	.intro{ padding: 75px 0 50px; }
+	.intro h1{ font-size: 26px;text-align: center;}
+	.intro p {line-height: 22px; padding: 10px 20px; text-align: center; font-size: 15px;}
+	.intro a {width: 205px; display: block; margin: 0 auto;}
+	.gallery {padding: 25px 0;}
+	.gallery-btn-1 {display: block; width: 210px; margin: 0 auto 10px;}
+	.gallery-btn-2 {display: block; width: 210px; margin: 0 auto;}
+	.ghover-head h3 {padding: 10px;}
+    .ghover-body p {padding: 10px; text-align: center;}
+    .structure {padding: 0 0 25px;}
+    .structure-heading {display: none;}
+    .structure h2 { margin-bottom: 30px;}
+    .filter-image{ margin-bottom: 30px; }
+    .option-panel ul li {font-size: 16px; line-height: 50px}
+    .story {padding: 50px 0 25px;}
+    .story-heading {display: none;}
+    .story-item {margin-bottom: 25px;}
+    .testimonial h2 {margin-bottom: 25px; text-align: center;}
+    .review-content p {padding: 10px 20px 0; text-align: center; margin: 0;}
+    .review-heading {display: none;}
+    .review-content h5 {padding-bottom: 142px;}
+    footer form .mb-3 {margin-bottom: 1rem !important;}
+    footer .form-control {width: 90%;}
+    footer .btn-footer-form {width: 90%;}
+    footer h2 {margin: 20px 0;}
+    .social-media {margin-bottom: 25px;}
+
+}
